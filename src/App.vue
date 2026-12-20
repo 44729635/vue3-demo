@@ -6,7 +6,7 @@
 <script setup>
 import { ref } from 'vue'
 const msg = ref('Hello Vue3')
-const count = ref(0)
+const count = ref(0);
 function add() {
   count.value++
 }
